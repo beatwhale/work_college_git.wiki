@@ -8,6 +8,7 @@
   <title>Document</title>
 </head>
 <body>
+	<h1>Автор - Устюжанов Родион</h1>
     <p>The default sidebar of GitHub is a flat list of all pages in alphabetical order. We recommend using a custom sidebar to add a visual hierarchy to documentation for easier reference.
 
       Use the headings in our documentation organization in the _Sidebar.md. When adding a new page, be sure to link the page as a link in the Sidebar under the correct section.</p>
